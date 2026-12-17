@@ -1,0 +1,40 @@
+# Datasets
+PlantVillageDataset/
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Training logs
+runs/
+logs/
+wandb/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
