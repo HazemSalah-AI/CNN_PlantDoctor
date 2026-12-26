@@ -1,5 +1,7 @@
 # PlantDoctor — Risk Register
 
+> **Phase 1 draft.** See the [current implementation](../../README.md) for the shipped features and measured results.
+
 ## Document Information
 
 - Project: PlantDoctor
@@ -16,7 +18,7 @@ This register identifies technical, computational, data quality, reliability and
 Likelihood and impact are rated on a qualitative scale from 1 to 5. These are engineering judgments, not statistically measured probabilities. When evidence is insufficient, the likelihood and risk score remain TBD.
 
 | Score | Likelihood | Impact |
-
+| --- | --- | --- |
 | 1 | Very unlikely | Negligible |
 | 2 | Unlikely | Minor |
 | 3 | Possible | Moderate |
@@ -30,7 +32,7 @@ $$
 ## 2. Risk Severity Levels
 
 | Score | Severity | Required response |
-
+| --- | --- | --- |
 | 1–4 | Low | Monitor during relevant phase |
 | 5–9 | Medium | Plan mitigation and verification |
 | 10–16 | High | Prioritize mitigation before affected acceptance gates |
@@ -44,7 +46,7 @@ These thresholds are a project-specific prioritization method. They do not repla
 All ratings are initial estimates. `Open` means mitigation has not been verified; `Pending Verification` means additional evidence is needed.
 
 | ID | Risk | L | I | Score | Severity | Mitigation | Owner | Status | Review phase |
-
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R-001 | Data leakage | 4 | 5 | 20 | Critical | Group-aware splitting and duplicate leakage checks | Project Engineer | Open | 3–5 |
 | R-002 | Real-world domain shift | 5 | 5 | 25 | Critical | Independent field evaluation where available; restrict claims | Project Engineer | Open | 10–11 |
 | R-003 | Background shortcut learning | 4 | 4 | 16 | High | EDA, background analysis and Grad-CAM | Project Engineer | Open | 4, 10 |

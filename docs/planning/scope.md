@@ -1,5 +1,7 @@
 # PlantDoctor — Project Scope
 
+> **Phase 1 draft.** See the [current implementation](../../README.md) for the shipped features and measured results.
+
 ## 1. Scope Overview
 
 ## 2. In-Scope Capabilities
@@ -47,7 +49,7 @@
 ## 6. Constraints
 
     Local GPU memory is limited to 4 GB.
-    System RAM is limited to 16 GB. 
+    System RAM is limited to 16 GB.
     The current PyTorch environment is CPU-only.
     Initial cloud expenditure is limited to $0.
 

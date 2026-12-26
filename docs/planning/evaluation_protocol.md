@@ -1,5 +1,7 @@
 # PlantDoctor — Evaluation Protocol
 
+> **Phase 1 draft.** See the [current implementation](../../README.md) for the shipped features and measured results.
+
 ## Document Information
 
 - Project: PlantDoctor
@@ -27,7 +29,7 @@ All performance targets in this document are preliminary. No model has been trai
 ### 2.1 Candidate Split Strategies
 
 | Strategy | Training | Validation | Test | Status |
-
+| --- | --- | --- | --- | --- |
 | A — Initial proposal | 70% | 15% | 15% | Proposed |
 | B — Preserve published test split | ~68% | ~12% | ~20% | Alternative under consideration |
 
@@ -81,7 +83,7 @@ If future use cases establish asymmetric error costs, disease recall or another 
 ## 4. Secondary Evaluation Metrics
 
 | Metric | Purpose |
-
+| --- | --- |
 | Accuracy | Overall fraction of correct predictions |
 | Balanced accuracy | Mean recall across classes |
 | Macro precision and recall | Equal-weight class-level performance |
@@ -96,7 +98,7 @@ Use the fixed verified class-index mapping for all metric computations. Compute 
 ## 5. Baseline Models
 
 | ID | Architecture | Validation Macro F1 | Final Test Macro F1 | Status | Priority |
-
+| --- | --- | --- | --- | --- | --- |
 | M0 | Majority-class predictor | TBD | Not scheduled | Not evaluated | P0 |
 | M1 | Custom CNN from scratch | TBD | Not scheduled | Not trained | P0 |
 | M2 | Frozen MobileNetV2 backbone | TBD | Not scheduled | Not trained | P0 |
@@ -121,7 +123,7 @@ Use repeated runs for close comparisons where resources permit, reporting variab
 ## 7. Preliminary Performance Targets
 
 | Metric | MVP Target (P0) | Portfolio Target (P1) |
-
+| --- | --- | --- |
 | Macro F1 | >= 90% | >= 95% |
 | Accuracy | >= 90% | >= 95% |
 | Balanced accuracy | Report | >= 90% |

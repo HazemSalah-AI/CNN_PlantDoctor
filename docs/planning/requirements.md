@@ -1,5 +1,7 @@
 # PlantDoctor — Project Requirements
 
+> **Phase 1 draft.** See the [current implementation](../../README.md) for the shipped features and measured results.
+
 ## Document Information
 
 - Project: PlantDoctor
@@ -152,7 +154,7 @@
         5. Add a batch dimension when required.
 
         Validation, testing, and inference shall use consistent,
-        deterministic preprocessing without training augmentation.  
+        deterministic preprocessing without training augmentation.
 
     ### 6.4 Tensor Shapes and Data Types
 
@@ -303,11 +305,11 @@
 ## 9. Supported Classes and Label Taxonomy
 
     Dataset: PlantVillage.
-    
+
     Selected configuration: Color/RGB (proposed).
-    
+
     Reported image count: 20,603.
-    
+
     Reported combined classes: 15.
 
     The supported classes will be derived from the selected PlantVillage dataset.

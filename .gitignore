@@ -38,3 +38,14 @@ wandb/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Local exports, private reports and working files
+/tmp/
+/output/
+/Architecture-Diagrams/
+/*.pdf
+/*.zip
+/LinkedIn*.txt
+.ruff_cache/
+.pytest_cache/
+!best_plant_doctor.pth
