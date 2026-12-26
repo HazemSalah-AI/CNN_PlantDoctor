@@ -1,6 +1,6 @@
-# System architecture — معمارية النظام
+# System architecture
 
-## High-Level Architecture — البنية العامة
+## Overview
 
 ```mermaid
 flowchart TB
@@ -19,7 +19,7 @@ flowchart TB
   class D saved
 ```
 
-## Training Pipeline — مسار التدريب
+## Training pipeline
 
 ```mermaid
 flowchart TB
@@ -43,9 +43,11 @@ flowchart TB
   class M saved
 ```
 
-كل مرحلة تستمر حتى 10 دورات تدريبية، وتتوقف مبكرًا بعد 3 دورات متتالية دون تحسّن. يستعيد البرنامج أفضل أوزان مسجلة في نهاية كل مرحلة. يحسب كود التدريب النتائج على مجموعة التحقق. ويقيس `evaluate.py` الأداء على مجموعة الاختبار عند اختيارها.
+Each stage runs for up to 10 epochs and stops early if validation loss fails to improve for three consecutive epochs. At the end of each stage, the training script restores the checkpoint with the lowest validation loss across all stages so far.
 
-## Inference Pipeline — مسار التنبؤ
+The training script reports validation loss and accuracy. Run `python evaluate.py --split test` to measure test performance. Add `--exclude-overlaps` to exclude exact duplicates from the test results.
+
+## Inference pipeline
 
 ```mermaid
 flowchart TB
@@ -63,7 +65,7 @@ flowchart TB
   style K fill:#fff0d8,stroke:#b67214,color:#653b08
 ```
 
-## System Workflow — سير عمل النظام
+## Prediction workflow
 
 ```mermaid
 sequenceDiagram
@@ -93,7 +95,7 @@ sequenceDiagram
   end
 ```
 
-## System Components — مكوّنات النظام
+## System components
 
 ```mermaid
 flowchart TB
@@ -110,4 +112,4 @@ flowchart TB
   class G saved
 ```
 
-يبدأ مسارا التدريب من أوزان ImageNet بشكل مستقل. تُحفظ نتائج التدريب الجديدة داخل مجلد `checkpoints/`. يحمّل التطبيق من جذر المشروع ملف `best_plant_doctor.pth` فقط.
+The baseline and fine-tuning scripts each start from ImageNet weights and save new checkpoints in `checkpoints/`. The Gradio app loads `best_plant_doctor.pth` from the repository root, so retraining leaves the bundled model unchanged.
